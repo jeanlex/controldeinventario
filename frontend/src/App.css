@@ -1,0 +1,97 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('/fondo-bodega.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #dfd1d1;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Navegación */
+nav {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  border-radius: 0 0 10px 10px;
+}
+
+nav a {
+  color: rgb(211, 59, 59);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Formularios */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px;
+  border: 1px solid #4b14a3;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 10px 14px;
+  border: 1px solid #2b1818;
+  text-align: left;
+}
+
+th {
+  background-color: #eee6e6;
+  color:#0a0808;
+   text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+  color: #0a0808;
+}
